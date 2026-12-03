@@ -6,13 +6,16 @@ I'm a data scientist and ML/AI engineer in **Leipzig, Germany**, with an MSc in 
 
 ---
 
-#### Featured project
+#### Featured projects
 
 **[How LLM agents fail under hostile conditions](https://github.com/Roniarya015/llm-agents-hostile-conditions)** (my MSc thesis)
 I tested a Llama 3.3 70B agent as an irrigation manager inside a physical crop simulator (DSSAT), over ~1,050 seasons and ~9,200 decisions under escalating climate stress.
 The main finding, the *Blind Budget Paradox*: the agent that could see its water budget never hallucinated, yet lost crops. The same agent without that information hallucinated in 74% of its decisions and saved all of them.
 
-####  Industry work (AI Automation Engineer, 4Property)
+**[Irish property valuation from public data](https://github.com/Roniarya015/irish-property-valuation)**
+A valuation model trained on 700,000+ public sales from the Property Price Register, adjusted with the CSO price index. It uses leak-free local price features, a time-based test on the most recent year, and calibrated 80% price ranges. It also includes a demonstration of how a leaky feature makes the model look better than it really is.
+
+#### Industry work (AI Automation Engineer, 4Property)
 
 - **Property valuation model:** gradient boosting on 78,000+ Irish sales, with a **9.4% median error** (down from 24–30%). I also found and fixed a data-leakage bug before the results were reported.
 - **Agent-performance dashboard:** SQL Server, Grafana and Docker on live CRM data. It runs on the company's own server, is used by a client agency, and has been handed over to the CRM vendor for integration.
@@ -20,7 +23,7 @@ The main finding, the *Blind Budget Paradox*: the agent that could see its water
 
 *This is company code, so it isn't public. I'm happy to walk through it in an interview.*
 
-####  Tools I use
+#### Tools I use
 
 Python · SQL · scikit-learn · PyTorch · pandas · Apache Spark · Docker · Azure · Grafana · Power BI · n8n · REST APIs
 
