@@ -23,7 +23,7 @@ My first version of this classifier scored a perfect 1.000. This rebuild shows w
 
 #### Industry work (AI Automation Engineer, 4Property)
 
-- **Property valuation model:** gradient boosting on 78,000+ Irish sales, with a **9.4% median error** (down from 24–30%). I also found and fixed a data-leakage bug before the results were reported.
+- **Property valuation model:** gradient boosting on 130,000+ Irish sales, with a **9.6% median error** on the most recent year of sales (down from 24–30%). When data leakage was suspected, I tested three possible sources; a time-based test exposed an undervaluation bias in rising markets, which I fixed by training on an inflation-adjusted target.
 - **Agent-performance dashboard:** SQL Server, Grafana and Docker on live CRM data. It runs on the company's own server, is used by a client agency, and has been handed over to the CRM vendor for integration.
 - **Workflow automation:** end-to-end client onboarding with n8n and document-signing APIs, replacing a manual process that took several days.
 
