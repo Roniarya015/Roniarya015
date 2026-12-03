@@ -2,7 +2,7 @@
 
 I'm a data scientist and ML/AI engineer in **Leipzig, Germany**, with an MSc in Computer Science (Big Data & AI). I build machine-learning systems that hold up on real data, and I test where they break.
 
-**Looking for:** Data Scientist or ML/AI Engineer roles in Germany, Switzerland or Austria.
+**Looking for:** Data Scientist or ML/AI Engineer roles.
 
 ---
 
