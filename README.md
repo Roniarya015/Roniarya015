@@ -18,6 +18,9 @@ A valuation model trained on 700,000+ public sales from the Property Price Regis
 **[Client onboarding automation (n8n)](https://github.com/Roniarya015/n8n-client-onboarding)**
 Two n8n workflows that take a new client from intake form to signed, filed paperwork: Drive folders, DocuSeal e-signature, Gmail and a Google Sheets tracker. Built so that retried webhooks and duplicate form submissions can't create duplicate work. A generic version of an automation I built at work.
 
+**[Dark-web listing analysis: two kinds of leakage](https://github.com/Roniarya015/darkweb-listing-analysis)**
+My first version of this classifier scored a perfect 1.000. This rebuild shows why: the "legal" data was mostly book titles, so the model flagged even a plain MacBook description as illicit. It then measures an honest task (20 listing categories), where testing on unseen vendors drops macro-F1 from 90 to 73.
+
 #### Industry work (AI Automation Engineer, 4Property)
 
 - **Property valuation model:** gradient boosting on 78,000+ Irish sales, with a **9.4% median error** (down from 24–30%). I also found and fixed a data-leakage bug before the results were reported.
