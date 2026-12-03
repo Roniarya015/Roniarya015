@@ -15,6 +15,9 @@ The main finding, the *Blind Budget Paradox*: the agent that could see its water
 **[Irish property valuation from public data](https://github.com/Roniarya015/irish-property-valuation)**
 A valuation model trained on 700,000+ public sales from the Property Price Register, adjusted with the CSO price index. It uses leak-free local price features, a time-based test on the most recent year, and calibrated 80% price ranges. It also includes a demonstration of how a leaky feature makes the model look better than it really is.
 
+**[Client onboarding automation (n8n)](https://github.com/Roniarya015/n8n-client-onboarding)**
+Two n8n workflows that take a new client from intake form to signed, filed paperwork: Drive folders, DocuSeal e-signature, Gmail and a Google Sheets tracker. Built so that retried webhooks and duplicate form submissions can't create duplicate work. A generic version of an automation I built at work.
+
 #### Industry work (AI Automation Engineer, 4Property)
 
 - **Property valuation model:** gradient boosting on 78,000+ Irish sales, with a **9.4% median error** (down from 24–30%). I also found and fixed a data-leakage bug before the results were reported.
